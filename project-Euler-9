@@ -31,5 +31,3 @@ def pyth_triplet(x):
                         return a*b*c
 print(factor(n))
 print(pyth_triplet(n))
-            
-    
